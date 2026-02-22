@@ -1,0 +1,98 @@
+import React from "react";
+import { motion } from "framer-motion";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Phone, Mail, Tv, SatelliteDish, Building2, Home } from "lucide-react";
+
+export default function TelecoWeb() {
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-800">
+      {/* HERO */}
+      <section className="bg-blue-900 text-white py-20 px-6 text-center">
+        <motion.h1
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="text-4xl md:text-6xl font-bold mb-6"
+        >
+          Digitaltecnic - Instalaciones Teleco Profesionales
+        </motion.h1>
+        <p className="text-lg md:text-xl max-w-3xl mx-auto mb-8">
+          En Digitaltecnic somos especialistas en instalación y mantenimiento de antenas terrestres (TDT), antenas satelitales, videoporteros y porteros electrónicos para edificios y viviendas particulares. Trabajamos con primeras marcas como ALCAD y FERMAX.
+        </p>
+        <Button className="text-lg px-8 py-6 rounded-2xl shadow-lg">
+          Solicitar Presupuesto
+        </Button>
+      </section>
+
+      {/* SERVICIOS */}
+      <section className="py-20 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold text-center mb-12">Nuestros Servicios</h2>
+        <div className="grid md:grid-cols-3 gap-8">
+          <Card className="rounded-2xl shadow-xl">
+            <CardContent className="p-6 text-center">
+              <Tv className="mx-auto mb-4" size={40} />
+              <h3 className="text-xl font-semibold mb-3">Antenas TDT</h3>
+              <p>
+                Instalación y mantenimiento de sistemas de recepción terrestre para comunidades y viviendas unifamiliares.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl shadow-xl">
+            <CardContent className="p-6 text-center">
+              <SatelliteDish className="mx-auto mb-4" size={40} />
+              <h3 className="text-xl font-semibold mb-3">Antenas Satélite</h3>
+              <p>
+                Montaje y orientación profesional de antenas parabólicas para recepción nacional e internacional.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl shadow-xl">
+            <CardContent className="p-6 text-center">
+              <Building2 className="mx-auto mb-4" size={40} />
+              <h3 className="text-xl font-semibold mb-3">Videoporteros</h3>
+              <p>
+                Instalación de videoporteros y porteros electrónicos para edificios y casas con equipos ALCAD y FERMAX.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* MARCAS */}
+      <section className="bg-white py-16 px-6 text-center">
+        <h2 className="text-3xl font-bold mb-6">Trabajamos con las Mejores Marcas</h2>
+        <p className="text-lg max-w-2xl mx-auto">
+          Instalamos sistemas oficiales de ALCAD y FERMAX, garantizando calidad, durabilidad y servicio técnico especializado.
+        </p>
+      </section>
+
+      {/* CONTACTO */}
+      <section className="bg-blue-100 py-20 px-6">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-3xl font-bold mb-8">Contacto</h2>
+          <div className="flex flex-col md:flex-row justify-center gap-8 text-lg">
+            <div className="flex items-center justify-center gap-2">
+              <Phone /> 600 000 000
+            </div>
+            <div className="flex items-center justify-center gap-2">
+              <Mail /> info@telecoinstalaciones.com
+            </div>
+          </div>
+          <div className="mt-10">
+            <Button className="px-8 py-6 text-lg rounded-2xl shadow-lg">
+              Llamar Ahora
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="bg-blue-900 text-white py-6 text-center">
+        <p>© {new Date().getFullYear()} Digitaltecnic - Todos los derechos reservados</p>
+      </footer>
+    </div>
+  );
+}
